@@ -25,3 +25,4 @@ export class WalletSDK {
 export { Wallet }
 export { TONConnector }
 export { EVMWallet }
+export { HDWalletManager, type GeneratedWallet, type WalletRecoveryMethod } from './hd-wallet'

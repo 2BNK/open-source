@@ -1,0 +1,57 @@
+/* 2BNK Pure CSS - No Tailwind dependency for instant run */
+:root {
+  --cyber-green: #00ff88;
+  --matrix-slate: #0a0f14;
+  --off-white: #f0f0f0;
+  --dark-mode: #111111;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  background: #0a0a0a;
+  color: #fff;
+  line-height: 1.5;
+}
+
+nav {
+  border-bottom: 1px solid #1a1a1a;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: #00ff88; }
+
+.btn-primary {
+  background: #00ff88;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 700;
+  transition: all 0.1s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover { background: #00cc6a; transform: translateY(-1px); }
+
+.logo-container { position: relative; width: 180px; height: 180px; margin-bottom: 32px; }
+.logo-svg { width: 100%; height: 100%; filter: drop-shadow(0 0 20px #00ff88); }
+.logo-breathing { animation: breathe 3s ease-in-out infinite; }
+@keyframes breathe {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+/* Dashboard & Cards */
+.bg-\\[\\#111\\] { background: #111; }
+.border-\\[\\#222\\] { border: 1px solid #222; }
+.p-6, .p-8 { padding: 1.5rem; }
+.text-\\[\\#00ff88\\] { color: #00ff88; }
+
+input { background: #000; color: #fff; border: 1px solid #333; padding: 12px; font-family: inherit; }
