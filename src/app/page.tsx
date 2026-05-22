@@ -2,23 +2,15 @@
 
 import React from 'react'
 import Link from 'next/link'
+import { AnimatedLogo } from './components/AnimatedLogo'
 
 export default function Home() {
   return (
     <main className="min-h-screen">
-      {/* Hero */}
-      <div className="flex flex-col items-center justify-center px-6 pt-20 pb-16 text-center">
-        <div className="logo-container mb-8">
-          <svg viewBox="0 0 200 200" className="logo-svg logo-breathing" fill="none" xmlns="http://www.w3.org/2000/svg">
-            {/* Outer ring */}
-            <circle cx="100" cy="100" r="85" stroke="#00ff88" strokeWidth="3" className="logo-path" />
-            {/* Inner hexagon representing vault layers */}
-            <path d="M100 30 L155 60 L155 120 L100 150 L45 120 L45 60 Z" stroke="#00ff88" strokeWidth="3" className="logo-path" />
-            {/* Central 2 */}
-            <text x="100" y="115" textAnchor="middle" fill="#00ff88" fontSize="72" fontWeight="900" fontFamily="monospace">2</text>
-            {/* Orbit lines for quantum routing */}
-            <circle cx="100" cy="100" r="55" stroke="#00ff88" strokeWidth="1.5" opacity="0.4" className="logo-path" />
-          </svg>
+      {/* Hero with PERFECT animated logo */}
+      <div className="flex flex-col items-center justify-center px-6 pt-16 pb-16 text-center">
+        <div className="mb-6">
+          <AnimatedLogo size={240} />
         </div>
 
         <h1 className="text-7xl font-bold tracking-[-3px] mb-3">2BNK</h1>

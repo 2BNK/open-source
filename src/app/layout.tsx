@@ -19,7 +19,13 @@ export default function RootLayout({
       <body className="bg-[#0a0a0a] text-white font-mono">
         <nav className="border-b border-[#1a1a1a] p-4 flex justify-between items-center">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-[#00ff88] rounded-full flex items-center justify-center text-black font-bold">2</div>
+            <div style={{ width: 32, height: 32 }}>
+              {/* Small animated logo in nav */}
+              <svg width="32" height="32" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="88" fill="none" stroke="#00ff88" strokeWidth="18" />
+                <path d="M100 28 L162 58 L162 122 L100 152 L38 122 L38 58 Z" fill="none" stroke="#00ff88" strokeWidth="18" />
+              </svg>
+            </div>
             <span className="text-xl font-bold tracking-[3px]">2BNK</span>
           </div>
           <div className="flex gap-6 text-sm">
@@ -27,6 +33,7 @@ export default function RootLayout({
             <a href="/wallet" className="hover:text-[#00ff88]">Wallet</a>
             <a href="/swap" className="hover:text-[#00ff88]">Quantum Swap</a>
             <a href="/security" className="hover:text-[#00ff88]">Security</a>
+            <a href="/referrals" className="hover:text-[#00ff88]">Referrals</a>
             <a href="/auth/register" className="hover:text-[#00ff88]">Create Account</a>
             <a href="/auth/login" className="hover:text-[#00ff88]">Login</a>
             <a href="/recovery" className="hover:text-[#00ff88]">Recovery</a>
