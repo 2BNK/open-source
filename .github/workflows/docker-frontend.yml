@@ -4,6 +4,11 @@ on:
   push:
     branches: [main, master]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag name (e.g. tagname)'
+        required: true
+        default: 'latest'
 
 jobs:
   build-frontend:
@@ -24,6 +29,6 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            2bnk/2bnk-frontend:latest
+            2bnk/2bnk-frontend:${{ github.event.inputs.tag || 'latest' }}
             2bnk/2bnk-frontend:${{ github.sha }}
-            2bnk/2bnk:${{ github.sha }}-frontend
+            2bnk/2bnk:frontend-${{ github.event.inputs.tag || 'latest' }}

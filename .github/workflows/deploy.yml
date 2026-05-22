@@ -16,7 +16,7 @@ jobs:
           node-version: '20'
       - run: npm ci
       - run: npm run build
-      - name: Deploy to Vercel
+      - name: Deploy to Vercel (optional - configure VERCEL_* secrets to enable real deploy)
         uses: amondnet/vercel-action@v25
         with:
           vercel-token: ${{ secrets.VERCEL_TOKEN }}
@@ -26,3 +26,4 @@ jobs:
           vercel-args: '--prod'
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        continue-on-error: true
